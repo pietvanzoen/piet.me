@@ -3,9 +3,6 @@
 @import 'header-footer';
 @import 'syntax';
 
-.home {
-  margin: 3em auto;
-}
 .home-intro {
   font-size: 6vw;
 }
@@ -93,17 +90,17 @@
   height: auto;
   box-sizing: content-box;
   display: block;
-  margin: 1em -1em;
+  margin: 1em calc(-1 * var(--sheet-pad));
   overflow: hidden;
   &,
   img {
     max-height: 460px;
-    border-radius: 0.2em;
   }
   img {
     width: 100%;
     object-fit: cover;
     object-position: center;
+    border-radius: 0; /* beats `article img` */
   }
 }
 .hero-ribbon img {
@@ -115,19 +112,19 @@
   max-width: 40%;
   margin: 0 0 1em 1em;
 }
+/* The thumbnail floats inside the column, so it keeps its rounded corners. */
+.hero-notes-thumbnail,
+.hero-notes-thumbnail img {
+  border-radius: 0.2em;
+}
 .hero-image__caption p {
   margin: 0;
 }
 .hero-image__caption {
   text-align: right;
-  padding: 0 1em;
+  padding: 0 var(--sheet-pad);
 }
 @media (max-width: 716px) {
-  .hero-image,
-  .hero-image img {
-    border-radius: 0;
-  }
-
   .img-right,
   .float-right,
   .float-left,
