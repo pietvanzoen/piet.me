@@ -22,7 +22,7 @@ Here's a quick run down on what's going on with me.
 
 **Advocacy:** Building [Oregon Ed Trail](https://oregonedtrail.org), a guide to how Oregon funds its schools.
 
-**Knitting:** On hiatus. All the necks are warm.
+**Knitting:** On hiatus. All the necks are warm. 🧣
 
 **Supporting:** [The Portland Thorns](https://www.thorns.com/) and [the Portland Fire](https://fire.wnba.com/). Both are in the off-season, so I'm counting down to spring. 🌹🔥
 
