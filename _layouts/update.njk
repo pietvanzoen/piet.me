@@ -11,7 +11,7 @@ layout: layout.njk
   <a href="{{ in_reply_to | url }}">Replying to {{ twitterHandle if twitterHandle !== '@pietvanzoen' else 'myself'}}</a>
   {%- endif %}
 
-  <div class="text-large">{{ content | safe }}</a>
+  <div class="text-large">{{ content | safe }}</div>
 
   {%- for link in content | parseLinks -%}
   {% set data = link | url | getOpenGraphData %}
