@@ -5,7 +5,6 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "update-updates": "git submodule update --init --recursive --remote && git submodule foreach git pull origin main && npm run sync-images",
     "watch:eleventy": "eleventy --config=eleventy.config.js --serve",
     "watch:sass": "npm run sass -- --watch",
     "start": "npm-run-all sass --parallel watch:*",

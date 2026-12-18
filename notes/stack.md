@@ -34,11 +34,10 @@ I run a single server for most of my projects. Here's the rundown of the stack a
 * Cronjob on server pulls updates periodically.
 * [Caddy file_server](https://caddyserver.com/docs/caddyfile/directives/file_server#file-server) mostly handles the rest.
 
-**[Dolphin](https://github.com/jeffkreeftmeijer/dolphin)**
+**Updates**
 
-* Microblogger tool for cross posting to twitter, mastodon, and GitHub.
-* Powers piet.me/updates. [Updates repo](https://github.com/pietvanzoen/updates).
-* Updates pulled into piet.me repo via git submodule.
+* Short posts for piet.me/updates are Markdown files in the site repo.
+* They used to come from [Dolphin](https://github.com/jeffkreeftmeijer/dolphin), a microblogger tool for cross posting to Twitter, Mastodon and GitHub. It's retired now.
 
 **[Plausible](https://plausible.io)**
 
