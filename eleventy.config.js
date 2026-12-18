@@ -144,6 +144,7 @@ module.exports = function (cfg) {
           'p-category',
           'p-author',
           'asciicast-tvFG35UnF0pISTpgn247JyqaP',
+          'email-link',
         ];
         html = (
           await posthtml()
