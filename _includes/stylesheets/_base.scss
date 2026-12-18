@@ -1,50 +1,58 @@
-/* atkinson-hyperlegible-regular - latin */
 @font-face {
-  font-family: 'Atkinson Hyperlegible';
+  font-family: 'Atkinson Hyperlegible Next';
   font-style: normal;
   font-weight: 400;
-  src: local(''),
-       url('/fonts/atkinson-hyperlegible-v10-latin-regular.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
-       url('/fonts/atkinson-hyperlegible-v10-latin-regular.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+  font-display: swap;
+  src: url('/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2') format('woff2');
 }
-/* atkinson-hyperlegible-italic - latin */
 @font-face {
-  font-family: 'Atkinson Hyperlegible';
+  font-family: 'Atkinson Hyperlegible Next';
   font-style: italic;
   font-weight: 400;
-  src: local(''),
-       url('/fonts/atkinson-hyperlegible-v10-latin-italic.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
-       url('/fonts/atkinson-hyperlegible-v10-latin-italic.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+  font-display: swap;
+  src: url('/fonts/atkinson-hyperlegible-next-latin-400-italic.woff2') format('woff2');
 }
-/* atkinson-hyperlegible-700 - latin */
 @font-face {
-  font-family: 'Atkinson Hyperlegible';
+  font-family: 'Atkinson Hyperlegible Next';
   font-style: normal;
   font-weight: 700;
-  src: local(''),
-       url('/fonts/atkinson-hyperlegible-v10-latin-700.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
-       url('/fonts/atkinson-hyperlegible-v10-latin-700.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+  font-display: swap;
+  src: url('/fonts/atkinson-hyperlegible-next-latin-700-normal.woff2') format('woff2');
 }
-
-/* atkinson-hyperlegible-mono-regular - latin */
+/* Soft-axis file: wght and SOFT axes. Headings set SOFT to 100. */
 @font-face {
-  font-family: 'Atkinson Hyperlegible Mono';
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/fraunces-latin-soft-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Maple Mono';
   font-style: normal;
   font-weight: 400;
-  src: local(''),
-       url('/fonts/atkinson-hyperlegible-mono-v8-latin-regular.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
-       url('/fonts/atkinson-hyperlegible-mono-v8-latin-regular.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+  font-display: swap;
+  src: url('/fonts/maple-mono-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Maple Mono';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/maple-mono-latin-400-italic.woff2') format('woff2');
 }
 
-html, html.light-theme {
+:root {
+  color-scheme: light;
   --accent-color: #126180;
   --text-color: #373737;
   --subtle-color: #ccc;
-  --muted-color: #888;
+  --muted-color: #6e6e6e;
   --link-color: #1984AF;
   --link-underline-color: #D2EEF9;
-  --offset-color: #fff;
-  --background-color: #fbf7f8;
+  --offset-color: #f8f5ef;
+  --paper-color: #fff;
+  --background-color: #f2ece2;
 
   --syntax-comment: #8e908c;
   --syntax-red: #c82829;
@@ -56,36 +64,6 @@ html, html.light-theme {
   --syntax-base: #4d4d4c;
   --syntax-background: #fff;
 }
-
-// @mixin dark-theme {
-//   --accent-color: #387f7b;
-//   --text-color: #fefefe;
-//   --subtle-color: #444;
-//   --muted-color: #999;
-//   --link-color: #ba5255;
-//   --offset-color: #1d1f21;
-//   --background-color: #222;
-
-//   --syntax-comment: #969896;
-//   --syntax-red: #cc6666;
-//   --syntax-orange: #de935f;
-//   --syntax-yellow: #f0c674;
-//   --syntax-green: #b5bd68;
-//   --syntax-blue: #81a2be;
-//   --syntax-purple: #b294bb;
-//   --syntax-base: #c5c8c6;
-//   --syntax-background: #1d1f21;
-// }
-
-// html.dark-theme {
-//   @include dark-theme;
-// }
-
-// @media (prefers-color-scheme: dark) {
-//   html {
-//     @include dark-theme;
-//   }
-// }
 
 *,
 *:before,
@@ -106,7 +84,7 @@ select,
 textarea,
 html,
 body {
-  font-family: "Atkinson Hyperlegible", sans-serif;
+  font-family: "Atkinson Hyperlegible Next", sans-serif;
   font-weight: normal;
   font-size: 18px;
   line-height: 1.5;
@@ -139,7 +117,10 @@ code,
 kbd,
 pre,
 samp {
-  font-family: "Atkinson Hyperlegible Mono", monospace;
+  font-family: "Maple Mono", monospace;
+  /* Maple's x-height is 0.560 vs Atkinson's 0.496; this keeps code the size it was. */
+  font-size-adjust: 0.496;
+  font-variant-ligatures: none;
 }
 
 h1, h2 {
@@ -150,14 +131,20 @@ h1,
 h2,
 h3,
 h4 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  font-variation-settings: "SOFT" 100;
   line-height: 1.2;
 }
 
+/* White column on the sand page. content-box, so the 4em of vertical padding is taken off min-height to avoid scrolling short pages. */
 body {
-  margin: 1em auto;
+  margin: 0 auto;
   max-width: 680px;
-  padding: 0 1em;
+  min-height: calc(100vh - 4em);
+  padding: 1em 1em 3em;
   box-sizing: content-box;
+  background-color: var(--paper-color);
 }
 
 img {
