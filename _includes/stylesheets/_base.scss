@@ -51,8 +51,7 @@
   --link-color: #1984AF;
   --link-underline-color: #D2EEF9;
   --offset-color: #f8f5ef;
-  --paper-color: #fff;
-  --background-color: #f2ece2;
+  --background-color: #fff;
 
   --syntax-comment: #8e908c;
   --syntax-red: #c82829;
@@ -137,14 +136,12 @@ h4 {
   line-height: 1.2;
 }
 
-/* White column on the sand page. content-box, so the 4em of vertical padding is taken off min-height to avoid scrolling short pages. */
 body {
   margin: 0 auto;
   max-width: 680px;
   min-height: calc(100vh - 4em);
   padding: 1em 1em 3em;
   box-sizing: content-box;
-  background-color: var(--paper-color);
 }
 
 img {
