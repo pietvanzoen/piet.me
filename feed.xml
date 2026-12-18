@@ -145,11 +145,10 @@
 &lt;li&gt;Cronjob on server pulls updates periodically.&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://caddyserver.com/docs/caddyfile/directives/file_server#file-server&quot;&gt;Caddy file_server&lt;/a&gt; mostly handles the rest.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/jeffkreeftmeijer/dolphin&quot;&gt;Dolphin&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Updates&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Microblogger tool for cross posting to twitter, mastodon, and GitHub.&lt;/li&gt;
-&lt;li&gt;Powers &lt;a href=&quot;http://piet.me/updates&quot;&gt;piet.me/updates&lt;/a&gt;. &lt;a href=&quot;https://github.com/pietvanzoen/updates&quot;&gt;Updates repo&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Updates pulled into &lt;a href=&quot;http://piet.me/&quot;&gt;piet.me&lt;/a&gt; repo via git submodule.&lt;/li&gt;
+&lt;li&gt;Short posts for &lt;a href=&quot;http://piet.me/updates&quot;&gt;piet.me/updates&lt;/a&gt; are Markdown files in the site repo.&lt;/li&gt;
+&lt;li&gt;They used to come from &lt;a href=&quot;https://github.com/jeffkreeftmeijer/dolphin&quot;&gt;Dolphin&lt;/a&gt;, a microblogger tool for cross posting to Twitter, Mastodon and GitHub. It&#39;s retired now.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://plausible.io/&quot;&gt;Plausible&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
