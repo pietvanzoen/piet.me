@@ -2,6 +2,7 @@
 @import 'base';
 @import 'header-footer';
 @import 'syntax';
+@import 'print';
 
 .home-intro {
   font-size: 6vw;
@@ -119,7 +120,7 @@
   text-align: right;
   padding: 0 1em;
 }
-@media (max-width: 716px) {
+@media (max-width: 616px) {
   .hero-image,
   .hero-image img {
     border-radius: 0;
