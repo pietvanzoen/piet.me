@@ -136,9 +136,14 @@ h4 {
   line-height: 1.2;
 }
 
+h3,
+h4 {
+  font-size: 1em;
+}
+
 body {
   margin: 0 auto;
-  max-width: 680px;
+  max-width: 580px;
   min-height: calc(100vh - 4em);
   padding: 1em 1em 3em;
   box-sizing: content-box;

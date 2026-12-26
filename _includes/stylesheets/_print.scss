@@ -1,0 +1,40 @@
+@media print {
+  @page {
+    margin: 2cm;
+  }
+
+  html,
+  body {
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+
+  /* Side padding stays: hero images offset it with negative margins. */
+  body {
+    max-width: none;
+    padding: 0 1em;
+  }
+
+  h1 {
+    font-size: 22pt;
+  }
+
+  h2 {
+    font-size: 14pt;
+  }
+
+  /* Some browsers drop the tick's fill when background graphics are off. */
+  input[type='checkbox'] {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Paper can't scroll, so wrap long code lines. */
+  pre,
+  pre code,
+  pre[class*='language-'],
+  pre code[class*='language-'] {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
